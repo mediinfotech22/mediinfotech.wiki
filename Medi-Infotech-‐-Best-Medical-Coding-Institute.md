@@ -1,5 +1,5 @@
 Medi Infotech - Medical Coding  Institute, Hyderabad
-Medi Infotech Medical Coding Institute, located in the vibrant city of Hyderabad, is a premier destination for individuals aspiring to build a successful career in medical coding. Renowned for its comprehensive curriculum, expert faculty, and state-of-the-art facilities, the institute has established itself as a trusted name in the field of healthcare education.
+Medi Infotech Medical Coding Institute, located in the vibrant city of Hyderabad, Bangalore and Pune is a premier destination for individuals aspiring to build a successful career in medical coding. Renowned for its comprehensive curriculum, expert faculty, and state-of-the-art facilities, the institute has established itself as a trusted name in the field of healthcare education.
 History and Mission
 Established in 2004, Medi Infotech [medical coding institute in hyderabad](https://mediinfotech.com) was founded with a singular mission: to provide top-notch training in medical coding and equip students with the skills and knowledge necessary to excel in the rapidly evolving healthcare industry. With a commitment to excellence and innovation, the institute has consistently strived to set new standards in healthcare education and 
 Programs and Curriculum
